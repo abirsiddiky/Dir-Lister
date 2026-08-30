@@ -64,4 +64,4 @@ define('SITE_TITLE', 'Index of'); // Header title
 
 ## 📄 License
 
-MIT © [Abir Siddiky](https://abir.dev.bd)
+GPL v3 © [Abir Siddiky](https://abir.dev.bd)
