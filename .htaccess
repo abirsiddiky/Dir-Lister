@@ -1,0 +1,26 @@
+# ── Directory Lister .htaccess ─────────────────────────────────
+# Place this in the root alongside index.php.
+
+# Route directory requests to index.php
+DirectoryIndex index.php
+
+# Disable Apache's built-in directory listing
+Options -Indexes
+
+# Prevent direct access to .htaccess and hidden config files
+<Files ".htaccess">
+  Order allow,deny
+  Deny from all
+</Files>
+
+# ── Optional: Clean URL routing (uncomment if mod_rewrite is available)
+# RewriteEngine On
+# RewriteBase /
+#
+# # Serve actual files/dirs normally
+# RewriteCond %{REQUEST_FILENAME} -f [OR]
+# RewriteCond %{REQUEST_FILENAME} -d
+# RewriteRule ^ - [L]
+#
+# # Everything else goes to index.php?dir=/
+# RewriteRule ^(.*)$ index.php?dir=/$1 [QSA,L]
